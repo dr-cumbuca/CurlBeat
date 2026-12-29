@@ -1,0 +1,12 @@
+/target/
+.venv/
+.cache/
+__pycache__/
+*.py[cod]
+downloads/
+footnet/
+samples/
+saida/
+output/
+*.log
+*.err
